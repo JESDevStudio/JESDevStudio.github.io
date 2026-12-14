@@ -237,6 +237,8 @@
   }
 
   svg.icon{ width: 16px; height: 16px; flex-shrink: 0; }
+  .privacy-link{ display: block; margin-top: 14px; font-size: 0.8rem; color: var(--text-dim); }
+  .privacy-link:hover{ color: var(--blue); }
 
   @media (max-width: 640px){
     .nav-links{ display: none; }
@@ -325,7 +327,8 @@
       tagline: "Catch. Dash. Repeat.",
       desc: "A 3D frisbee-catching game starring a very good dog. In active development.",
       status: "dev",
-      playStoreUrl: null
+      playStoreUrl: null,
+      privacyUrl: "fetch-frenzy/privacy.html"
     },
     {
       name: "Wear Their Eyes",
@@ -351,6 +354,7 @@
         ? `<a class="btn btn-primary" href="${g.playStoreUrl}" target="_blank" rel="noopener">Get it on Google Play</a>`
         : `<span class="btn btn-ghost" aria-disabled="true">Coming soon</span>`
       }
+      ${g.privacyUrl ? `<a class="privacy-link" href="${g.privacyUrl}">Privacy policy</a>` : ''}
     </div>
   `).join('');
 </script>
